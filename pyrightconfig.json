@@ -1,0 +1,17 @@
+{
+  "exclude": [
+    "**/node_modules",
+    "**/__pycache__",
+    "env311",
+    "backend/venv",
+    ".git"
+  ],
+  "venvPath": ".",
+  "reportMissingTypeStubs": false,
+  "reportUnannotatedClassAttribute": false,
+  "reportAttributeAccessIssue": false,
+  "reportArgumentType": false,
+  "reportAssignmentType": false,
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "basic"
+}
